@@ -1,5 +1,7 @@
 # Volta 8X AmPLIfy: DeepSeek-V4.1-Flash-1214 on eight V100-SXM2 32 GB cards, every routed expert in EXL3 on the cards (PP2 x TP4)
 
+> **Moved.** Volta 8X AmPLIfy, with its whole engine and scripts that take you from a clone to a running server, is at [ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4](https://github.com/ProprietaryLegal/Volta-8X-AmPLIfy-DeepSeek-V4.1-Flash-1214-EXL3-8xV100-SXM2-PP2xTP4). This is the first release of 2026-12-21, kept as a record; it cannot be run from what is here.
+
 Built by **Nick Mermiges, Esq.**, founder of [PLI Labs](https://proprietarylegal.ai/labs.html) · [proprietarylegal.ai](https://proprietarylegal.ai)
 
 DeepSeek-V4.1-Flash-1214 on eight Tesla V100 cards: two pipeline stages of four tensor-parallel cards, all 15,360 routed
